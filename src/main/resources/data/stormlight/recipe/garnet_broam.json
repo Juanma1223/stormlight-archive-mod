@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GPG",
+    "PBP",
+    "GPG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "P": {
+      "item": "stormlight:garnet_polestone"
+    },
+    "B": {
+      "item": "minecraft:gold_nugget"
+    }
+  },
+  "result": {
+    "id": "stormlight:sphere_broam",
+    "count": 1,
+    "components": {
+      "stormlight:sphere_data": {
+        "polestone": "garnet",
+        "stormlight": 0.0
+      }
+    }
+  }
+}

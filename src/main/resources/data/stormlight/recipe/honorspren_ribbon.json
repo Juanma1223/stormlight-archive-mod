@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "LPL",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "P": {
+      "item": "stormlight:sapphire_polestone"
+    }
+  },
+  "result": {
+    "id": "stormlight:honorspren_ribbon",
+    "count": 1
+  }
+}

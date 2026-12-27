@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "stormlight:item/sphere_mark_glass_infused",
+    "layer1": "stormlight:item/sphere_mark_gem"
+  }
+}

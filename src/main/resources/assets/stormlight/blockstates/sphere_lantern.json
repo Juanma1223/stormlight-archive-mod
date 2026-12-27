@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "infused=false": {
+      "model": "stormlight:block/sphere_lantern_dun"
+    },
+    "infused=true": {
+      "model": "stormlight:block/sphere_lantern_infused"
+    }
+  }
+}

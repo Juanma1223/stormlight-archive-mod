@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " O ",
+    "APA",
+    " O "
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "P": {
+      "item": "stormlight:garnet_polestone"
+    }
+  },
+  "result": {
+    "id": "stormlight:cryptic_pattern",
+    "count": 1
+  }
+}

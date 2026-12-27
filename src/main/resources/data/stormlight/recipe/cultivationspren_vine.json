@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " V ",
+    "EPE",
+    " V "
+  ],
+  "key": {
+    "V": {
+      "item": "minecraft:vine"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "P": {
+      "item": "stormlight:emerald_polestone"
+    }
+  },
+  "result": {
+    "id": "stormlight:cultivationspren_vine",
+    "count": 1
+  }
+}

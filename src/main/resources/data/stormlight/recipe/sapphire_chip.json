@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GPG",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "P": {
+      "item": "stormlight:sapphire_polestone"
+    }
+  },
+  "result": {
+    "id": "stormlight:sphere_chip",
+    "count": 2,
+    "components": {
+      "stormlight:sphere_data": {
+        "polestone": "sapphire",
+        "stormlight": 0.0
+      }
+    }
+  }
+}
